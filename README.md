@@ -4,8 +4,6 @@ Bu proje, trafik videolarındaki araçları **YOLO11** ve **BoT-SORT** ile tespi
 
 ## Ekran Görüntüsü
 
-> Kendi videonuzdan aldığınız ekran görüntüsünü repo içine `assets/demo.png` olarak yükleyerek aşağıdaki görselin görünmesini sağlayabilirsiniz.
-
 ![Uygulama Demo Görseli](assets/ss.png)
 
 ## Proje Yapısı
