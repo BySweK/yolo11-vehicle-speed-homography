@@ -31,8 +31,8 @@ vehicle-speed-estimation-yolo11/
 ## Kurulum
 
 ```bash
-git clone [https://github.com/BySweK/vehicle-speed-estimation-yolo11.git](https://github.com/BySweK/vehicle-speed-estimation-yolo11.git)
-cd vehicle-speed-estimation-yolo11
+git clone [https://github.com/BySweK/vehicle-speed-homoghraphy.git](https://github.com/BySweK/vehicle-speed-homography.git)
+cd vehicle-speed-estimation-homography
 pip install -r requirements.txt
 ```
 
