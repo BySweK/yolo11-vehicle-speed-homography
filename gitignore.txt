@@ -1,27 +1,23 @@
-Python
-
-pycache/
+# Python
+__pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
 dist/
 build/
 
-Sanal ortamlar
-
+# Sanal ortamlar
 .venv/
 venv/
 env/
 .conda/
 
-IDE ve editörler
-
+# IDE ve editörler
 .vscode/
 .idea/
 *.swp
 
-Model ağırlıkları, test videoları ve çıktılar
-
+# Model ağırlıkları, test videoları ve çıktılar
 *.pt
 *.pth
 *.onnx
